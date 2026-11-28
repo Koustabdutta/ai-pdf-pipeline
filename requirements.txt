@@ -1,0 +1,8 @@
+watchdog
+boto3
+confluent-kafka
+ray[default]
+pypdf
+qdrant-client
+requests
+streamlit
